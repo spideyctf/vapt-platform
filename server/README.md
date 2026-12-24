@@ -104,6 +104,7 @@ The server uses the following configuration:
 - **Port**: 3001 (default, can be set via PORT environment variable)
 - **ZAP API Key**: `q1uvd9crju662p4ere2l91cs44` (default, can be set via ZAP_API_KEY environment variable)
 - **ZAP API Base URL**: `http://localhost:8080/JSON` (default, can be set via ZAP_API_BASE_URL environment variable)
+- **MobSF API Key**: no default; set `MOBSF_API_KEY` in `server/.env` to use mobile scans
 
 ## Setup
 
